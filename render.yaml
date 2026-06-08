@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: sukish-portfolio
+    runtime: static
+    repo: https://github.com/sukishmohan/portfolio
+    branch: main
+    buildCommand: ""
+    staticPublishPath: .
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
